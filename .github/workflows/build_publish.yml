@@ -2,6 +2,7 @@ name: Build and Publish package
 on:
   push:
     branches: [ master ]
+  workflow_dispatch:
 
 jobs:
   build-publish-package:
